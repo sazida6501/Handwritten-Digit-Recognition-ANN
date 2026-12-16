@@ -42,7 +42,7 @@ The project uses the MNIST handwritten digit dataset.
 
 ## ANN Model Architecture
 
-The selected Model C architecture:
+Four ANN architectures were implemented and compared. Model C was selected based on validation accuracy.
 
 | Layer | Configuration |
 |---|---|
@@ -51,18 +51,30 @@ The selected Model C architecture:
 | Hidden Layer 2 | 64 neurons – ReLU |
 | Output Layer | 10 neurons – Softmax |
 
-**Optimizer:** Adam  
-**Loss Function:** Sparse Categorical Crossentropy  
-**Training Epochs:** 5  
+**Optimizer:** Adam
+
+**Loss Function:** Sparse Categorical Crossentropy
+
+**Training Epochs:** 5
+
 **Batch Size:** 128
 
 ## Model Experimentation
 
 Four ANN architectures were developed and compared.
 
-The models were evaluated using validation accuracy and test performance. The selected architecture is evaluated on the held-out MNIST test dataset.
+The models were evaluated using validation accuracy and test performance.
 
-The original experiment recorded approximately 97.05% test accuracy for Model C. Fresh execution of the corrected notebook may produce slightly different results.
+The original experiment recorded the following test accuracy:
+
+| Model | Test Accuracy |
+|---|---:|
+| Model A | 97.02% |
+| Model B | 96.66% |
+| Model C | 97.05% |
+| Model D | 97.05% |
+
+Model C achieved 97.05% test accuracy and the highest validation accuracy in the recorded experiment.
 
 ## Model Evaluation
 
@@ -73,6 +85,26 @@ The project includes:
 - Confusion matrix.
 - Classification report.
 - Individual digit predictions.
+
+## Project Screenshots
+
+### 1. MNIST Dataset Samples
+
+![MNIST Dataset Samples](screenshots/02_mnist_dataset_samples.png)
+
+### 2. Training and Validation Accuracy
+
+![Validation Accuracy](screenshots/03_validation_accuracy_by_epoch.png)
+
+### 3. Test Accuracy Comparison
+
+![Test Accuracy Comparison](screenshots/05_test_accuracy_comparison.png)
+
+### 4. Interactive Gradio Application
+
+The application allows users to draw digits and view predictions.
+
+![Gradio Digit Prediction](screenshots/01_gradio_digit_prediction.png)
 
 ## Interactive Gradio Application
 
@@ -95,6 +127,12 @@ Users can:
 5. Train and evaluate the ANN models.
 6. Launch the Gradio interface.
 
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
 ## Future Improvements
 
 - Experiment with Convolutional Neural Networks (CNN).
@@ -109,3 +147,4 @@ Users can:
 B.Tech – Computer Science and Engineering
 
 GitHub: [sazida6501](https://github.com/sazida6501)
+
